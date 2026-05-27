@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de compras</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <div class="icono-logo">✦</div>
+            <h1>Cyber<span>Shop</span></h1>
+            <p class="eslogan">Tu estilo definitivo en el entorno digital de Panchito</p>
+        </div>
+        <div class="info-cabecera">
+            <span class="badge-tienda">Tienda oficial de Panchito</span>
+        </div>
+    </header>
+
+    <main class="contenedor-principal">
+        <div class="productos">
+            <div class="tarjetas">
+
+                <div class="tarjeta">
+                    <img src="image/camisa.jpg" alt="">
+                    <h2>Camisa</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem atque incidunt quae inventore repudiandae beatae!</p>
+                    <button onclick="agregar('camisa',15)">Agregar al Carrito</button>
+                </div>
+
+                <div class="tarjeta">
+                    <img src="image/pantalón.jpg" alt="">
+                    <h2>Pantalon</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem atque incidunt quae inventore repudiandae beatae!</p>
+                    <button onclick="agregar('pantalon',35)">Agregar al Carrito</button>
+                </div>
+
+                <div class="tarjeta">
+                    <img src="image/zapatos.jpg" alt="">
+                    <h2>Zapatos</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem atque incidunt quae inventore repudiandae beatae!</p>
+                    <button onclick="agregar('zapatos',65)">Agregar al Carrito</button>
+                </div>
+
+                <div class="tarjeta">
+                     <img src="image/sombreros.jpg" alt="">
+                    <h2>Sombreros</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem atque incidunt quae inventore repudiandae beatae!</p>
+                    <button onclick="agregar('sombreros',45)">Agregar al Carrito</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="carrito">
+            <div class="seccion-carrito">
+                <h2>Carrito</h2>
+                <ul id="carrito"></ul>
+                <p id="total"></p>
+                <button onclick="vaciar()">Vaciar Carrito</button>                
+            </div>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
